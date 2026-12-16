@@ -1,0 +1,30 @@
+{
+    "short_description": "Une application météo Android riche en fonctionnalités, visualisations et sources supportées.",
+    "description": "Breezy Weather est une application météo gratuite et libre en Material 3 Expressive avec des visualisations bien pensées, prenant en charge les prévisions, les conditions météorologiques en temps réel, les prévisions immédiates, la qualité de l’air, le pollen, les alertes, à partir de plus de 50 sources météorologiques, telles que Météo-France, Atmo, ECCC, MeteoLux et Open-Meteo.",
+    "images": [
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/01-main-header-light.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/02-main-header-dark.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/03-main-blocks-1.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/04-main-blocks-2.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/05-warnings.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/06-settings.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/07-sources.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/fr/images/phoneScreenshots/08-details.png"
+    ],
+
+    "installation.title": "Installation",
+    "installation.instruction1": "Breezy Weather n’est pas disponible dans le Google Play Store, mais vous pouvez télécharger la dernière version avec le bouton ci-dessous et l’installer manuellement.",
+    "installation.download": "Télécharger",
+    "installation.instruction2": "Une fois que vous aurez ajouté votre premier emplacement, nous vous recommandons vivement d’activer les notifications de mise à jour de l’appli lorsque vous y serez invité.",
+    "installation.instruction3": "Pour d’autres méthodes d’installation, veuillez consulter le <a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/INSTALL.md\">document d’installation</a>.",
+
+    "documentation.title": "Documentation disponible (en anglais) :",
+    "documentation.help": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/HELP.md\">Aide / Foire Aux Questions</a> : emplacement, dépannage des erreurs, mises à jour de données météo, lanceur, design",
+    "documentation.homepage": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/HOMEPAGE.md\">Page d’accueil</a> : explique le fonctionnement de l’écran principal",
+    "documentation.day_details": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/DAY_DETAILS.md\">Détails par jour</a> : explique le fonctionnement de certains éléments des écrans de détail",
+    "documentation.settings": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/SETTINGS.md\">Paramètres</a> : explique le fonctionnement de certains éléments des écrans de paramètres",
+    "documentation.sources": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/SOURCES.md\">Sources</a> : documentation relative aux sources actuellement prises en charge dans Breezy Weather",
+    "documentation.coverage": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/COVERAGE.md\">Couverture</a> : état de la couverture des sources météorologiques à travers le monde",
+    "documentation.third_party": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/3RD_PARTY.md\">Applis tierces</a> : liste des applications pouvant interagir avec Breezy Weather (si autorisées)",
+    "documentation.privacy_policy": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/PRIVACY.md\">Politique de confidentialité</a>"
+}

@@ -1,0 +1,29 @@
+{
+    "short_description": "A feature-rich Android weather app with good visualizations and many sources supported.",
+    "description": "Breezy Weather is a feature-rich free and open source Material 3 Expressive weather app with well-thought-out visualizations, supporting forecast, real-time weather conditions, nowcasting, air quality, pollen, alerts, from more than 50 weather sources, such as NWS, Met Office UK, Met Éireann, ECCC and Open-Meteo.",
+    "images": [
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01-main-header-light.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02-main-header-dark.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/03-main-blocks-1.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/04-main-blocks-2.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/05-settings.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/06-sources.png",
+        "https://raw.githubusercontent.com/breezy-weather/breezy-weather/main/fastlane/metadata/android/en-US/images/phoneScreenshots/07-details.png"
+    ],
+
+    "installation.title": "Installation",
+    "installation.instruction1": "Breezy Weather is not available in the Google Play Store, but you can download the latest version with the button below and install it manually.",
+    "installation.download": "Download",
+    "installation.instruction2": "Once you’ve added your first location, we strongly recommend that you enable app update notifications when prompted.",
+    "installation.instruction3": "For other installation methods, please check the <a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/INSTALL.md\">installation document</a>.",
+
+    "documentation.title": "Available documentation:",
+    "documentation.help": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/HELP.md\">Help / Frequently Asked Questions</a>: locations, troubleshooting errors, weather updates, launcher, design",
+    "documentation.homepage": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/HOMEPAGE.md\">Homepage</a>: describes how the main screen works",
+    "documentation.day_details": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/DAY_DETAILS.md\">Day details</a>: describes how some elements of the detail screens work",
+    "documentation.settings": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/SETTINGS.md\">Settings</a>: describes how some elements of the settings screens work",
+    "documentation.sources": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/SOURCES.md\">Sources</a>: documentation for sources currently supported in Breezy Weather",
+    "documentation.coverage": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/docs/COVERAGE.md\">Coverage</a>: coverage status of weather sources around the world",
+    "documentation.third_party": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/3RD_PARTY.md\">3rd party apps</a>: list of apps that can interact with Breezy Weather (if allowed)",
+    "documentation.privacy_policy": "<a href=\"https://github.com/breezy-weather/breezy-weather/blob/main/PRIVACY.md\">Privacy policy</a>"
+}

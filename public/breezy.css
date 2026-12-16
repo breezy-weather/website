@@ -1,0 +1,8 @@
+.gallery {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.gallery img {
+    max-width: 250px;
+}
